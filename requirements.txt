@@ -1,0 +1,6 @@
+pandas
+soundfile
+librosa
+openai-whisper
+whisper
+difflib
